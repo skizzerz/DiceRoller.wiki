@@ -1,0 +1,3 @@
+DiceRoller is a .NET library to allow rolling a wide variety of dice. It supports an extensible rolling syntax packed with numerous built-in roll modifiers as well as the ability to define custom functions and macros. At this time, adding additional roll syntax is not supported.
+
+Want to find out more about the dice syntax? [[Rolling dice|Check here!]] If you're more curious about integrating this library into your project, you'll want to view the [[API]] documentation instead.
